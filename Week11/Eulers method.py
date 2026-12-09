@@ -1,5 +1,4 @@
 def f(x, y):
-    """Returns dy/dx for the ODE dy/dx = 2x^2 y."""
     return 2 * x**2 * y
 
 x0 = 0
